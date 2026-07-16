@@ -17,6 +17,8 @@ app.use(helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' } }));
 
 const ALLOWED_ORIGINS = [
   process.env.CLIENT_URL || 'http://localhost:5173',
+  'http://localhost:5173',
+  'https://tech-vruk-spendlens-assignment.vercel.app',
 ];
 
 app.use(cors({
